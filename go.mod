@@ -1,6 +1,6 @@
 module github.com/joshkunz/fakelib
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/bogem/id3v2/v2 v2.1.4
@@ -10,5 +10,5 @@ require (
 
 require (
 	golang.org/x/sys v0.28.0 // indirect
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
